@@ -1,0 +1,112 @@
+body {
+    background-color: lightblue;
+}
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+}
+
+button {
+    padding: 12px;
+    font-size: 16px;
+    height: 45px;
+    cursor: pointer;
+}
+body {
+    background-color: lightblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+.calculator {
+    background-color: white;
+    width: 260px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+.display
+ {
+  
+    margin-bottom: 15px;
+}
+
+.display input {
+     width: 100%;
+    height: 65px;
+    font-size: 28px;
+    font-weight: bold;
+    text-align: right;
+    border: none;
+    outline: none;
+    background-color: #f5f7fa;
+    border-radius: 12px;
+    padding: 12px;
+    box-sizing: border-box;
+    margin-bottom: 15px;
+}
+button {
+    background-color: #f1f3f5;
+    border: none;
+    border-radius: 12px;
+    height: 48px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* AC Button */
+.clear {
+    background-color: #e74c3c;
+    color: white;
+}
+.clear:hover {
+    background-color: #c0392b;
+}
+/* Equal Button */
+.equal {
+    background-color: #2878D0;
+    color: white;
+    grid-column: span 2;
+}
+.equal:hover {
+    background-color: #1c5da8;
+}
+
+/* Hover Effect */
+button:hover {
+      background-color: #dfe4ea;
+    transform: scale(1.03);
+}
+.calculator {
+    background-color: #ffffff;
+    width: 280px;
+    padding: 22px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+/* Mobile Responsive Design */
+
+@media (max-width: 480px) {
+
+    .calculator {
+        width: 85%;
+        max-width: 300px;
+        padding: 18px;
+    }
+
+    button {
+        height: 50px;
+        font-size: 17px;
+    }
+
+    .display input {
+        height: 60px;
+        font-size: 25px;
+    }
+
+}
